@@ -4,5 +4,5 @@ Raspbian comes with lots of nice development tools already installed. However we
 apt-get install lcov
 
 apt-get install libboost-thread-dev libboost-filesystem-dev libboost-date-time-dev \
-    libboost-system-dev
+    libboost-regex-dev libboost-system-dev
 ```
