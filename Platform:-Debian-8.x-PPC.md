@@ -12,3 +12,7 @@ apt-get install zlib1g-dev
 apt-get install pkg-config
 apt-get install ruby lcov
 ```
+
+Clone the `libhttpserver` repository, change to the directory and type `make` to build the library.
+
+To run the tests type `make test`.
