@@ -7,7 +7,7 @@ apt-get install gcc g++ make automake autoconf libtool
 apt-get install git
 apt-get install python-pip
 apt-get install wget curl unzip
-apt-get install -y libboost-all-dev
+apt-get install libboost-all-dev
 apt-get install zlib1g-dev
 apt-get install pkg-config
 apt-get install ruby lcov
