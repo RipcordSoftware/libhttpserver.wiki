@@ -5,7 +5,7 @@ pkg install gmake
 pkg install wget
 pkg install curl
 pkg install boost-libs
-pkg install pkg-config
+pkg install pkgconf
 pkg install llvm37
 pkg install rsync
 ```
