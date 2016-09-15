@@ -9,9 +9,9 @@ pkg install pkgconf
 pkg install rsync
 ```
 
-There seems to be an issue generating code coverage with clang on FreeBSD. To resolve the problem remove all references to `--coverage` from the files in `src/httpserver/nbproject` and `src/libhttpserver/nbproject`.
+There seems to be an issue generating code coverage with clang on FreeBSD when building in Debug. To resolve the problem remove all references to `--coverage` from the files in `src/httpserver/nbproject` and `src/libhttpserver/nbproject`.
 
-To build:
+To build with Release settings:
 ```bash
 gmake CXX='lang++' CXXFLAGS='-I/usr/local/include -L/usr/local/lib" CONF=Release -j 2
 ```
