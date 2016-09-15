@@ -6,7 +6,6 @@ pkg install wget
 pkg install curl
 pkg install boost-libs
 pkg install pkgconf
-pkg install llvm37
 pkg install rsync
 ```
 
@@ -14,5 +13,5 @@ There seems to be an issue generating code coverage with clang on FreeBSD. To re
 
 To build:
 ```bash
-gmake -j 2 CXX="c++ -I/usr/local/include -L/usr/local/lib" CONF=Release
+gmake CXX='lang++' CXXFLAGS='-I/usr/local/include -L/usr/local/lib" CONF=Release -j 2
 ```
