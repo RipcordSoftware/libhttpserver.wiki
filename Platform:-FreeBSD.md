@@ -13,5 +13,5 @@ There seems to be an issue generating code coverage with clang on FreeBSD when b
 
 To build with Release settings:
 ```bash
-gmake CXX='clang++' CXXFLAGS='-I/usr/local/include -L/usr/local/lib" CONF=Release -j 2
+gmake CXX='clang++' CXXFLAGS='-I/usr/local/include' LDFLAGS='-L/usr/local/lib" CONF=Release -j 2
 ```
